@@ -2,6 +2,9 @@
 tiny_data/
 transformer_output.npz
 
+# Generated visualization
+/transformer_graph.html
+
 # Virtual environments
 .venv/
 venv/
