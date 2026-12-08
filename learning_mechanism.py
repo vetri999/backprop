@@ -39,6 +39,10 @@ def compute_loss(prediction, actual):
     loss = sum(log_probabilities) / len(log_probabilities)
     return loss
 
+def computational_paths():
+    # This function can be used to demonstrate the computational paths of the loss calculation
+    pass
+
 
 if __name__ == "__main__":
 
@@ -51,5 +55,6 @@ if __name__ == "__main__":
     actual = [0, 1] # Input 2
     
     loss = compute_loss(prediction, actual)
+    computational_paths()
     print("Loss:", loss)
     
